@@ -5,3 +5,9 @@
 ```
 brew install --cask mahdi-salmanzade/tap/donutdock
 ```
+
+[AudioControl](https://github.com/mahdi-salmanzade/AudioControl) is a volume slider for every app on your Mac:
+
+```
+brew install --cask mahdi-salmanzade/tap/audiocontrol
+```
