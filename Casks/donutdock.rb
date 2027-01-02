@@ -1,6 +1,6 @@
 cask "donutdock" do
-  version "1.3.2"
-  sha256 "2fc4a8c7c7ec6be85c5ab947d622eef9722b00e875963726dbb77427a4ab95fc"
+  version "1.3.3"
+  sha256 "2702823e5476ec3c04ec9c268a9907e1f26a02f825a6703f895ad4b8be17901c"
 
   url "https://github.com/mahdi-salmanzade/DonutDock/releases/download/v#{version}/DonutDock-#{version}.zip"
   name "DonutDock"
