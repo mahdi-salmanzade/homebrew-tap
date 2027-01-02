@@ -1,6 +1,6 @@
 cask "audiocontrol" do
-  version "1.4.0"
-  sha256 "c1ff973a5cdacc9915c9c79e15f5840d8d7d73f081c305faaf3db2aa078b46f8"
+  version "1.4.1"
+  sha256 "9a6813dbd14f15658822027c8d89b67ffc6cfc80f3cccf915914d1c62c571813"
 
   url "https://github.com/mahdi-salmanzade/AudioControl/releases/download/v#{version}/AudioControl-#{version}.zip"
   name "AudioControl"
